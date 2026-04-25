@@ -1,0 +1,462 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3F1751512F9C43A0006D2298 /* OJTTimeTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751502F9C43A0006D2298 /* OJTTimeTrackerApp.swift */; };
+		3F1751552F9C43A2006D2298 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F1751542F9C43A2006D2298 /* Assets.xcassets */; };
+		3F1751582F9C43A2006D2298 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F1751572F9C43A2006D2298 /* Preview Assets.xcassets */; };
+		3F1751652F9C4486006D2298 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751642F9C4486006D2298 /* LoginView.swift */; };
+		3F1751672F9C449E006D2298 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751662F9C449E006D2298 /* RegisterView.swift */; };
+		3F1751692F9C44C0006D2298 /* ForgotPasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751682F9C44C0006D2298 /* ForgotPasswordView.swift */; };
+		3F17516B2F9C45F2006D2298 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F17516A2F9C45F2006D2298 /* MainTabView.swift */; };
+		3F17516D2F9C460E006D2298 /* TimeInOutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F17516C2F9C460E006D2298 /* TimeInOutView.swift */; };
+		3F17516F2F9C4639006D2298 /* RecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F17516E2F9C4639006D2298 /* RecordsView.swift */; };
+		3F1751712F9C4656006D2298 /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751702F9C4656006D2298 /* ReportView.swift */; };
+		3F1751732F9C466E006D2298 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751722F9C466E006D2298 /* SettingsView.swift */; };
+		3F17517C2F9C4DF6006D2298 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F17517B2F9C4DF6006D2298 /* DatabaseManager.swift */; };
+		3F17517E2F9C4E0E006D2298 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F17517D2F9C4E0E006D2298 /* User.swift */; };
+		3F1751802F9C4E21006D2298 /* Attendance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F17517F2F9C4E21006D2298 /* Attendance.swift */; };
+		3F1751822F9C4E40006D2298 /* DailyTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751812F9C4E40006D2298 /* DailyTask.swift */; };
+		3F1751852F9C4EC8006D2298 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751842F9C4EC8006D2298 /* AuthService.swift */; };
+		3F1751872F9C4EED006D2298 /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751862F9C4EED006D2298 /* DatabaseService.swift */; };
+		3F1751892F9C4F4B006D2298 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1751882F9C4F4B006D2298 /* ContentView.swift */; };
+		3F17518C2F9C51C9006D2298 /* SQLite in Frameworks */ = {isa = PBXBuildFile; productRef = 3F17518B2F9C51C9006D2298 /* SQLite */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3F17514D2F9C43A0006D2298 /* OJTTimeTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OJTTimeTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F1751502F9C43A0006D2298 /* OJTTimeTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OJTTimeTrackerApp.swift; sourceTree = "<group>"; };
+		3F1751542F9C43A2006D2298 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3F1751572F9C43A2006D2298 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3F1751642F9C4486006D2298 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		3F1751662F9C449E006D2298 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		3F1751682F9C44C0006D2298 /* ForgotPasswordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordView.swift; sourceTree = "<group>"; };
+		3F17516A2F9C45F2006D2298 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3F17516C2F9C460E006D2298 /* TimeInOutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeInOutView.swift; sourceTree = "<group>"; };
+		3F17516E2F9C4639006D2298 /* RecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsView.swift; sourceTree = "<group>"; };
+		3F1751702F9C4656006D2298 /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		3F1751722F9C466E006D2298 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3F17517B2F9C4DF6006D2298 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		3F17517D2F9C4E0E006D2298 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		3F17517F2F9C4E21006D2298 /* Attendance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attendance.swift; sourceTree = "<group>"; };
+		3F1751812F9C4E40006D2298 /* DailyTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyTask.swift; sourceTree = "<group>"; };
+		3F1751842F9C4EC8006D2298 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		3F1751862F9C4EED006D2298 /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseService.swift; sourceTree = "<group>"; };
+		3F1751882F9C4F4B006D2298 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3F17514A2F9C43A0006D2298 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F17518C2F9C51C9006D2298 /* SQLite in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3F1751442F9C43A0006D2298 = {
+			isa = PBXGroup;
+			children = (
+				3F17514F2F9C43A0006D2298 /* OJTTimeTracker */,
+				3F17514E2F9C43A0006D2298 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3F17514E2F9C43A0006D2298 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3F17514D2F9C43A0006D2298 /* OJTTimeTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3F17514F2F9C43A0006D2298 /* OJTTimeTracker */ = {
+			isa = PBXGroup;
+			children = (
+				3F1751832F9C4EAC006D2298 /* Services */,
+				3F17517A2F9C4CB7006D2298 /* Views */,
+				3F1751792F9C4CA6006D2298 /* Models */,
+				3F1751782F9C4C8F006D2298 /* Database */,
+				3F1751502F9C43A0006D2298 /* OJTTimeTrackerApp.swift */,
+				3F1751542F9C43A2006D2298 /* Assets.xcassets */,
+				3F1751562F9C43A2006D2298 /* Preview Content */,
+				3F1751882F9C4F4B006D2298 /* ContentView.swift */,
+			);
+			path = OJTTimeTracker;
+			sourceTree = "<group>";
+		};
+		3F1751562F9C43A2006D2298 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				3F1751572F9C43A2006D2298 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3F1751782F9C4C8F006D2298 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				3F17517B2F9C4DF6006D2298 /* DatabaseManager.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		3F1751792F9C4CA6006D2298 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3F17517D2F9C4E0E006D2298 /* User.swift */,
+				3F17517F2F9C4E21006D2298 /* Attendance.swift */,
+				3F1751812F9C4E40006D2298 /* DailyTask.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3F17517A2F9C4CB7006D2298 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3F1751722F9C466E006D2298 /* SettingsView.swift */,
+				3F1751702F9C4656006D2298 /* ReportView.swift */,
+				3F17516E2F9C4639006D2298 /* RecordsView.swift */,
+				3F17516C2F9C460E006D2298 /* TimeInOutView.swift */,
+				3F17516A2F9C45F2006D2298 /* MainTabView.swift */,
+				3F1751682F9C44C0006D2298 /* ForgotPasswordView.swift */,
+				3F1751642F9C4486006D2298 /* LoginView.swift */,
+				3F1751662F9C449E006D2298 /* RegisterView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3F1751832F9C4EAC006D2298 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3F1751842F9C4EC8006D2298 /* AuthService.swift */,
+				3F1751862F9C4EED006D2298 /* DatabaseService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3F17514C2F9C43A0006D2298 /* OJTTimeTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F17515B2F9C43A2006D2298 /* Build configuration list for PBXNativeTarget "OJTTimeTracker" */;
+			buildPhases = (
+				3F1751492F9C43A0006D2298 /* Sources */,
+				3F17514A2F9C43A0006D2298 /* Frameworks */,
+				3F17514B2F9C43A0006D2298 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OJTTimeTracker;
+			packageProductDependencies = (
+				3F17518B2F9C51C9006D2298 /* SQLite */,
+			);
+			productName = OJTTimeTracker;
+			productReference = 3F17514D2F9C43A0006D2298 /* OJTTimeTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3F1751452F9C43A0006D2298 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					3F17514C2F9C43A0006D2298 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 3F1751482F9C43A0006D2298 /* Build configuration list for PBXProject "OJTTimeTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3F1751442F9C43A0006D2298;
+			packageReferences = (
+				3F17518A2F9C51C9006D2298 /* XCRemoteSwiftPackageReference "SQLite.swift" */,
+			);
+			productRefGroup = 3F17514E2F9C43A0006D2298 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3F17514C2F9C43A0006D2298 /* OJTTimeTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3F17514B2F9C43A0006D2298 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F1751582F9C43A2006D2298 /* Preview Assets.xcassets in Resources */,
+				3F1751552F9C43A2006D2298 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3F1751492F9C43A0006D2298 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F1751822F9C4E40006D2298 /* DailyTask.swift in Sources */,
+				3F1751652F9C4486006D2298 /* LoginView.swift in Sources */,
+				3F1751892F9C4F4B006D2298 /* ContentView.swift in Sources */,
+				3F17516F2F9C4639006D2298 /* RecordsView.swift in Sources */,
+				3F17517C2F9C4DF6006D2298 /* DatabaseManager.swift in Sources */,
+				3F1751712F9C4656006D2298 /* ReportView.swift in Sources */,
+				3F17516B2F9C45F2006D2298 /* MainTabView.swift in Sources */,
+				3F1751872F9C4EED006D2298 /* DatabaseService.swift in Sources */,
+				3F17517E2F9C4E0E006D2298 /* User.swift in Sources */,
+				3F1751692F9C44C0006D2298 /* ForgotPasswordView.swift in Sources */,
+				3F1751802F9C4E21006D2298 /* Attendance.swift in Sources */,
+				3F1751852F9C4EC8006D2298 /* AuthService.swift in Sources */,
+				3F1751672F9C449E006D2298 /* RegisterView.swift in Sources */,
+				3F1751512F9C43A0006D2298 /* OJTTimeTrackerApp.swift in Sources */,
+				3F17516D2F9C460E006D2298 /* TimeInOutView.swift in Sources */,
+				3F1751732F9C466E006D2298 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3F1751592F9C43A2006D2298 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3F17515A2F9C43A2006D2298 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3F17515C2F9C43A2006D2298 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"OJTTimeTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.phil.OJTTimeTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3F17515D2F9C43A2006D2298 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"OJTTimeTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.phil.OJTTimeTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3F1751482F9C43A0006D2298 /* Build configuration list for PBXProject "OJTTimeTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F1751592F9C43A2006D2298 /* Debug */,
+				3F17515A2F9C43A2006D2298 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3F17515B2F9C43A2006D2298 /* Build configuration list for PBXNativeTarget "OJTTimeTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F17515C2F9C43A2006D2298 /* Debug */,
+				3F17515D2F9C43A2006D2298 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3F17518A2F9C51C9006D2298 /* XCRemoteSwiftPackageReference "SQLite.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stephencelis/SQLite.swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.14.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3F17518B2F9C51C9006D2298 /* SQLite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F17518A2F9C51C9006D2298 /* XCRemoteSwiftPackageReference "SQLite.swift" */;
+			productName = SQLite;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3F1751452F9C43A0006D2298 /* Project object */;
+}
